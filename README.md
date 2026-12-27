@@ -79,7 +79,7 @@ Usa a versão 1.1 ou mais nova: se o automático falhar, ela mostra como pôr a 
 ## Conferir o arquivo (opcional)
 SHA-256 do instalador:
 ```
-f8fe5a5976e57fa7a48d07711ee384916154a0718ace627d6dc56109fb8bb439
+d42c4e1fe9c851445c165c5bf9fd03266de16a4a63082baef33fb3ba6b966e7d
 ```
 
 Feito pelo canal **Ei Curioso**.
