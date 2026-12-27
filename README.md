@@ -2,9 +2,9 @@
 <h1 align="center">Ei Curioso Novelinhas</h1>
 <p align="center">Programa gratuito que cria novelinhas com inteligência artificial: tu cola a história e ele faz as fotos, grava as cenas com voz, confere as falas e monta o vídeo com capa e texto do post.</p>
 
-## [⬇️ BAIXAR O PROGRAMA (Windows, 558 MB)](../../releases/latest/download/Instalar-Ei-Curioso-Novelinhas.exe)
+## [⬇️ BAIXAR O PROGRAMA (Windows, 581 MB)](../../releases/latest/download/Instalar-Ei-Curioso-Novelinhas.exe)
 
-## [📱 BAIXAR NO CELULAR (Android, menos de 1 MB)](../../releases/latest/download/Ei-Curioso-Novelinhas.apk)
+## [📱 BAIXAR NO CELULAR (Android, 3 MB)](../../releases/latest/download/Ei-Curioso-Novelinhas.apk)
 
 ![O programa](img/programa.png)
 
@@ -16,12 +16,15 @@
 
 ## O que dá pra fazer
 - **A IA inventa ou tu já tem o roteiro:** cola a tua história do jeito que estiver, e o programa prepara o pedido pra IA passar ela pro formato certo.
+- **Nove estilos:** novela, ação, terror, anime, anime de luta, desenho 3D, desenho 2D, quadrinhos e massinha. Tem até briga coreografada, golpe por golpe.
 - **Em pé ou deitado:** 9:16 pro TikTok, Reels e Shorts, ou 16:9 pro YouTube.
 - **Tamanho em minutos:** de 1 a 25. Ele calcula as partes e as cenas.
 - **Continuar a história:** pediram parte 2? Um botão puxa a mesma história, com os mesmos personagens, rostos e lugares.
 - **Juntar tudo num vídeo só:** quando as partes ficam prontas, ele junta sozinho e avisa.
 - **Fila com prioridade:** arrasta uma história pra cima ou pausa. O robô termina a cena, guarda e troca.
 - **Personagem não se repete** de uma história pra outra.
+
+![Escolher o estilo](img/estilos.png)
 
 ## Meus personagens
 Já tem os teus personagens? Aperta em **Meus personagens**, põe a foto, o nome e como ele é. Depois marca quem entra em "Pedir a história": o robô usa o rosto da tua foto em vez de criar um novo.
@@ -41,7 +44,7 @@ Quem fala é a inteligência artificial do gerador: nos idiomas mais comuns a pr
 3. Clica em **Instalar** e, no final, em **Concluir**.
 
 ## Como usar
-1. **Pedir a história:** escolhe o tema (ou cola o teu roteiro), o formato (em pé ou deitado), os minutos, o idioma e o visual (realista, anime, desenho...). Aperta "Copiar pedido" e cola na tua IA.
+1. **Pedir a história:** escolhe o tema (ou cola o teu roteiro), o formato (em pé ou deitado), os minutos, o idioma e o visual (novela, ação, terror, anime, anime de luta, desenho 3D, desenho 2D, quadrinhos ou massinha; o fundo da tela mostra um clipe de cada um). Aperta "Copiar pedido" e cola na tua IA.
 2. **Colar a história:** copia a resposta da IA, aperta "Colar a história" e depois "Pôr na fila".
 3. **Ligar o robô:** na primeira vez, confirma a pasta da extensão e entra na tua conta do HubGuru. Depois ele trabalha escondido.
 
@@ -79,7 +82,7 @@ Usa a versão 1.1 ou mais nova: se o automático falhar, ela mostra como pôr a 
 ## Conferir o arquivo (opcional)
 SHA-256 do instalador:
 ```
-d42c4e1fe9c851445c165c5bf9fd03266de16a4a63082baef33fb3ba6b966e7d
+4290bbd7c662964ce70bc02eb52e9931283bca3f8688d01a3de69dc5592640b6
 ```
 
 Feito pelo canal **Ei Curioso**.
