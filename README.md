@@ -4,6 +4,8 @@
 
 ## [⬇️ BAIXAR O PROGRAMA (Windows, 555 MB)](../../releases/latest/download/Instalar-Ei-Curioso-Novelinhas.exe)
 
+## [📱 BAIXAR NO CELULAR (Android, menos de 1 MB)](../../releases/latest/download/Ei-Curioso-Novelinhas.apk)
+
 ![O programa](img/programa.png)
 
 ## O que precisa
@@ -25,6 +27,19 @@
 O vídeo, a capa e o texto ficam na pasta **Novelinhas prontas**, na Área de Trabalho.
 
 ![Exemplos feitos com o programa](img/exemplos.jpg)
+
+## 📱 No celular (Android)
+Precisa do Android 8 ou mais novo e da mesma conta do HubGuru. O celular faz tudo sozinho, sem computador.
+
+1. Baixa pelo botão ali em cima, no Chrome do celular, e abre o arquivo.
+2. Se o Android pedir, deixa o Chrome instalar aplicativos. Só faz isso se tu baixou daqui.
+3. Se o Google oferecer **Verificar app**, aceita e depois toca em **Instalar**.
+4. No aplicativo: **1** pede a história (dá pra mandar direto pra tua IA), **2** cola a resposta, **3** liga o robô e entra na tua conta.
+5. Toca em **Deixar trabalhar com a tela apagada**, põe o celular na tomada e no Wi-Fi. Pode sair do aplicativo, mas não fecha ele.
+
+O vídeo pronto aparece na galeria do celular. Se o celular desligar no meio, abre o aplicativo de novo que ele continua de onde parou. Quando sair versão nova, aparece um botão verde pra atualizar.
+
+O celular ainda não confere as falas, não corta silêncio e não faz a capa: isso é só no programa do computador.
 
 ## Deu "Faltou a extensão"?
 1. Fecha as janelas do Chrome que o programa abriu e aperta **Abrir o robô** de novo.
