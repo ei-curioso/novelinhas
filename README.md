@@ -26,6 +26,13 @@ O vídeo, a capa e o texto ficam na pasta **Novelinhas prontas**, na Área de Tr
 
 ![Exemplos feitos com o programa](img/exemplos.jpg)
 
+## Deu "Faltou a extensão"?
+1. Fecha as janelas do Chrome que o programa abriu e aperta **Abrir o robô** de novo.
+2. Espera a janelinha abrir com a pasta já preenchida e aperta **Selecionar pasta** (não aperta Cancelar nem o X).
+3. Se o campo estiver vazio, cola isto nele: `%USERPROFILE%\Ei Curioso Novelinhas\_programa\extensao`
+
+Usa a versão 1.1 ou mais nova: se o automático falhar, ela mostra como pôr a extensão na mão. Quem tem a 1.0 instala esta por cima, uma vez só: as tuas histórias continuam lá. Da 1.1 em diante o programa avisa quando sai versão nova e se atualiza com um clique.
+
 ## Bom saber
 - O programa **não pede nem guarda a tua senha**. O login fica só no navegador do teu computador.
 - Enquanto o robô trabalha, não entra na mesma conta do HubGuru em outro navegador: ele pode desconectar o robô.
@@ -36,7 +43,7 @@ O vídeo, a capa e o texto ficam na pasta **Novelinhas prontas**, na Área de Tr
 ## Conferir o arquivo (opcional)
 SHA-256 do instalador:
 ```
-d3cca8014a46cfb0d0e47c77aa9de6538065e52be3b4f541cbc80483568fc42b
+d9449f86ef7dd4a79c6bd9e717c9f965c81da51b289bdfa9d0d2ef34dbf3fd2d
 ```
 
 Feito pelo canal **Ei Curioso**.
