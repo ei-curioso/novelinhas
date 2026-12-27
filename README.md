@@ -43,7 +43,7 @@ Usa a versão 1.1 ou mais nova: se o automático falhar, ela mostra como pôr a 
 ## Conferir o arquivo (opcional)
 SHA-256 do instalador:
 ```
-d9449f86ef7dd4a79c6bd9e717c9f965c81da51b289bdfa9d0d2ef34dbf3fd2d
+6d95f3d960907448877d1853797091f1b3e4254de63ee34bb5b73996fa632f22
 ```
 
 Feito pelo canal **Ei Curioso**.
