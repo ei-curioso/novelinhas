@@ -14,6 +14,11 @@
 - Uma IA pra escrever a história: Claude, ChatGPT ou Muse.
 - Uns 2 GB livres pro programa e mais uns 2 GB pra cada história.
 
+## Meus personagens
+Já tem os teus personagens? Aperta em **Meus personagens**, põe a foto, o nome e como ele é. Depois marca quem entra em "Pedir a história": o robô usa o rosto da tua foto em vez de criar um novo.
+
+Usa foto nítida, de uma pessoa só, da cintura pra cima, com a roupa da história e no mesmo visual (realista, anime, desenho). Só foto tua, de personagem inventado ou de adulto que deixou.
+
 ## Em qualquer idioma
 A história pode ser falada em qualquer idioma: tem uma lista com 42 (português, inglês, espanhol, francês, alemão, italiano, japonês, coreano, chinês, árabe, hindi, russo...) e um campo pra escrever outro. Também vale o sotaque, como "espanhol do México" ou "português de Portugal". A capa sai no alfabeto certo.
 
@@ -65,7 +70,7 @@ Usa a versão 1.1 ou mais nova: se o automático falhar, ela mostra como pôr a 
 ## Conferir o arquivo (opcional)
 SHA-256 do instalador:
 ```
-9c60fe72a58f29b49ef3c78ed88bede54db438421db44345985aaa90b6ba3622
+5ef9dba58d9b6cdb4f9406ed7ee96ed4cb48ed0ff96778631c566b72776fcc20
 ```
 
 Feito pelo canal **Ei Curioso**.
