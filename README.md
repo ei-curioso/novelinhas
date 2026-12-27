@@ -2,7 +2,7 @@
 <h1 align="center">Ei Curioso Novelinhas</h1>
 <p align="center">Programa gratuito que cria novelinhas com inteligência artificial: tu cola a história e ele faz as fotos, grava as cenas com voz, confere as falas e monta o vídeo com capa e texto do post.</p>
 
-## [⬇️ BAIXAR O PROGRAMA (Windows, 555 MB)](../../releases/latest/download/Instalar-Ei-Curioso-Novelinhas.exe)
+## [⬇️ BAIXAR O PROGRAMA (Windows, 558 MB)](../../releases/latest/download/Instalar-Ei-Curioso-Novelinhas.exe)
 
 ## [📱 BAIXAR NO CELULAR (Android, menos de 1 MB)](../../releases/latest/download/Ei-Curioso-Novelinhas.apk)
 
@@ -13,6 +13,14 @@
 - Uma conta com **plano ativo no HubGuru**. O programa é gratuito, mas é lá que as imagens e os vídeos são gerados.
 - Uma IA pra escrever a história: Claude, ChatGPT ou Muse.
 - Uns 2 GB livres pro programa e mais uns 2 GB pra cada história.
+
+## O que dá pra fazer
+- **A IA inventa ou tu já tem o roteiro:** cola a tua história do jeito que estiver, e o programa prepara o pedido pra IA passar ela pro formato certo.
+- **Tamanho em minutos:** de 1 a 25. Ele calcula as partes e as cenas.
+- **Continuar a história:** pediram parte 2? Um botão puxa a mesma história, com os mesmos personagens, rostos e lugares.
+- **Juntar tudo num vídeo só:** quando as partes ficam prontas, ele junta sozinho e avisa.
+- **Fila com prioridade:** arrasta uma história pra cima ou pausa. O robô termina a cena, guarda e troca.
+- **Personagem não se repete** de uma história pra outra.
 
 ## Meus personagens
 Já tem os teus personagens? Aperta em **Meus personagens**, põe a foto, o nome e como ele é. Depois marca quem entra em "Pedir a história": o robô usa o rosto da tua foto em vez de criar um novo.
@@ -32,9 +40,9 @@ Quem fala é a inteligência artificial do gerador: nos idiomas mais comuns a pr
 3. Clica em **Instalar** e, no final, em **Concluir**.
 
 ## Como usar
-1. **Pedir a história:** escolhe o tema, o idioma (qualquer um), o visual (realista, anime, desenho...) e o tamanho. Aperta "Copiar pedido" e cola na tua IA.
-2. **Colar a história:** copia a resposta da IA, aperta "Colar história" e depois "Pôr na fila".
-3. **Abrir o robô:** na primeira vez, confirma a pasta da extensão e entra na tua conta do HubGuru. Depois ele trabalha escondido.
+1. **Pedir a história:** escolhe o tema (ou cola o teu roteiro), os minutos, o idioma e o visual (realista, anime, desenho...). Aperta "Copiar pedido" e cola na tua IA.
+2. **Colar a história:** copia a resposta da IA, aperta "Colar a história" e depois "Pôr na fila".
+3. **Ligar o robô:** na primeira vez, confirma a pasta da extensão e entra na tua conta do HubGuru. Depois ele trabalha escondido.
 
 O vídeo, a capa e o texto ficam na pasta **Novelinhas prontas**, na Área de Trabalho.
 
@@ -54,7 +62,7 @@ O vídeo pronto aparece na galeria do celular. Se o celular desligar no meio, ab
 O celular ainda não confere as falas, não corta silêncio e não faz a capa: isso é só no programa do computador.
 
 ## Deu "Faltou a extensão"?
-1. Fecha as janelas do Chrome que o programa abriu e aperta **Abrir o robô** de novo.
+1. Fecha as janelas do Chrome que o programa abriu e aperta **Ligar** de novo.
 2. Espera a janelinha abrir com a pasta já preenchida e aperta **Selecionar pasta** (não aperta Cancelar nem o X).
 3. Se o campo estiver vazio, cola isto nele: `%USERPROFILE%\Ei Curioso Novelinhas\_programa\extensao`
 
@@ -70,7 +78,7 @@ Usa a versão 1.1 ou mais nova: se o automático falhar, ela mostra como pôr a 
 ## Conferir o arquivo (opcional)
 SHA-256 do instalador:
 ```
-5ef9dba58d9b6cdb4f9406ed7ee96ed4cb48ed0ff96778631c566b72776fcc20
+7154bc7685b908d1f3b08e044b20a59b1e024a622b08f7fa68b28fae29f6567e
 ```
 
 Feito pelo canal **Ei Curioso**.
