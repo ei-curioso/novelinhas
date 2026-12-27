@@ -14,13 +14,20 @@
 - Uma IA pra escrever a história: Claude, ChatGPT ou Muse.
 - Uns 2 GB livres pro programa e mais uns 2 GB pra cada história.
 
+## Em qualquer idioma
+A história pode ser falada em qualquer idioma: tem uma lista com 42 (português, inglês, espanhol, francês, alemão, italiano, japonês, coreano, chinês, árabe, hindi, russo...) e um campo pra escrever outro. Também vale o sotaque, como "espanhol do México" ou "português de Portugal". A capa sai no alfabeto certo.
+
+Quem fala é a inteligência artificial do gerador: nos idiomas mais comuns a pronúncia costuma sair melhor. Escuta uma cena antes de fazer a história inteira. Os botões do programa continuam em português.
+
+![Escolher o idioma](img/pedir.png)
+
 ## Como instalar
 1. Baixa pelo botão ali em cima e abre o arquivo.
 2. Se aparecer a tela azul "O Windows protegeu o computador", é porque o programa é novo e ainda não tem assinatura digital, que é paga. Clica em **Mais informações** e depois em **Executar assim mesmo**. Só faz isso se tu baixou daqui.
 3. Clica em **Instalar** e, no final, em **Concluir**.
 
 ## Como usar
-1. **Pedir a história:** escolhe o tema, o idioma, o visual (realista, anime, desenho...) e o tamanho. Aperta "Copiar pedido" e cola na tua IA.
+1. **Pedir a história:** escolhe o tema, o idioma (qualquer um), o visual (realista, anime, desenho...) e o tamanho. Aperta "Copiar pedido" e cola na tua IA.
 2. **Colar a história:** copia a resposta da IA, aperta "Colar história" e depois "Pôr na fila".
 3. **Abrir o robô:** na primeira vez, confirma a pasta da extensão e entra na tua conta do HubGuru. Depois ele trabalha escondido.
 
@@ -58,7 +65,7 @@ Usa a versão 1.1 ou mais nova: se o automático falhar, ela mostra como pôr a 
 ## Conferir o arquivo (opcional)
 SHA-256 do instalador:
 ```
-6d95f3d960907448877d1853797091f1b3e4254de63ee34bb5b73996fa632f22
+9c60fe72a58f29b49ef3c78ed88bede54db438421db44345985aaa90b6ba3622
 ```
 
 Feito pelo canal **Ei Curioso**.
