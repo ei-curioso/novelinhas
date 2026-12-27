@@ -16,6 +16,7 @@
 
 ## O que dá pra fazer
 - **A IA inventa ou tu já tem o roteiro:** cola a tua história do jeito que estiver, e o programa prepara o pedido pra IA passar ela pro formato certo.
+- **Em pé ou deitado:** 9:16 pro TikTok, Reels e Shorts, ou 16:9 pro YouTube.
 - **Tamanho em minutos:** de 1 a 25. Ele calcula as partes e as cenas.
 - **Continuar a história:** pediram parte 2? Um botão puxa a mesma história, com os mesmos personagens, rostos e lugares.
 - **Juntar tudo num vídeo só:** quando as partes ficam prontas, ele junta sozinho e avisa.
@@ -40,7 +41,7 @@ Quem fala é a inteligência artificial do gerador: nos idiomas mais comuns a pr
 3. Clica em **Instalar** e, no final, em **Concluir**.
 
 ## Como usar
-1. **Pedir a história:** escolhe o tema (ou cola o teu roteiro), os minutos, o idioma e o visual (realista, anime, desenho...). Aperta "Copiar pedido" e cola na tua IA.
+1. **Pedir a história:** escolhe o tema (ou cola o teu roteiro), o formato (em pé ou deitado), os minutos, o idioma e o visual (realista, anime, desenho...). Aperta "Copiar pedido" e cola na tua IA.
 2. **Colar a história:** copia a resposta da IA, aperta "Colar a história" e depois "Pôr na fila".
 3. **Ligar o robô:** na primeira vez, confirma a pasta da extensão e entra na tua conta do HubGuru. Depois ele trabalha escondido.
 
@@ -78,7 +79,7 @@ Usa a versão 1.1 ou mais nova: se o automático falhar, ela mostra como pôr a 
 ## Conferir o arquivo (opcional)
 SHA-256 do instalador:
 ```
-7154bc7685b908d1f3b08e044b20a59b1e024a622b08f7fa68b28fae29f6567e
+f8fe5a5976e57fa7a48d07711ee384916154a0718ace627d6dc56109fb8bb439
 ```
 
 Feito pelo canal **Ei Curioso**.
