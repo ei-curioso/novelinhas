@@ -16,7 +16,10 @@
 
 ## O que dá pra fazer
 - **A IA inventa ou tu já tem o roteiro:** cola a tua história do jeito que estiver, e o programa prepara o pedido pra IA passar ela pro formato certo.
-- **Nove estilos:** novela, ação, terror, anime, anime de luta, desenho 3D, desenho 2D, quadrinhos e massinha. Tem até briga coreografada, golpe por golpe.
+- **Tua ideia ou sorteio:** se tu não escrever nada, o programa sorteia pessoa, lugar, objeto, segredo e rostos só pra ti, pra história não sair igual à dos outros. O melhor é escrever a tua própria ideia.
+- **Estilo cinema:** planos sem fala, detalhes, câmera de vários ângulos e cenas que continuam do último quadro da anterior.
+- **Imagem mais nítida (computador):** liga lá em cima e o vídeo passa no melhorador de imagem do Guru antes de montar. Demora mais.
+- **Dez estilos:** novela, cinema, ação, terror, anime, anime de luta, desenho 3D, desenho 2D, quadrinhos e massinha. Tem até briga coreografada, golpe por golpe.
 - **Em pé ou deitado:** 9:16 pro TikTok, Reels e Shorts, ou 16:9 pro YouTube.
 - **Tamanho em minutos:** de 1 a 25. Ele calcula as partes e as cenas.
 - **Continuar a história:** pediram parte 2? Um botão puxa a mesma história, com os mesmos personagens, rostos e lugares.
@@ -43,8 +46,10 @@ Quem fala é a inteligência artificial do gerador: nos idiomas mais comuns a pr
 2. Se aparecer a tela azul "O Windows protegeu o computador", é porque o programa é novo e ainda não tem assinatura digital, que é paga. Clica em **Mais informações** e depois em **Executar assim mesmo**. Só faz isso se tu baixou daqui.
 3. Clica em **Instalar** e, no final, em **Concluir**.
 
+**Deu "Erro 5: Acesso negado"?** É o Windows ou o antivírus que não deixou o instalador abrir. Baixa de novo por este site, clica no arquivo com o botão direito > **Propriedades** > marca **Desbloquear** (se aparecer) > OK. Reinicia, clica com o botão direito e escolhe **Executar como administrador**. Se continuar, abre **Segurança do Windows** > **Proteção contra vírus e ameaças** > **Histórico de proteção**, acha o instalador e escolhe **Permitir**. Só libera esse arquivo, sem desligar o antivírus.
+
 ## Como usar
-1. **Pedir a história:** escolhe o tema (ou cola o teu roteiro), o formato (em pé ou deitado), os minutos, o idioma e o visual (novela, ação, terror, anime, anime de luta, desenho 3D, desenho 2D, quadrinhos ou massinha; o fundo da tela mostra um clipe de cada um). Aperta "Copiar pedido" e cola na tua IA.
+1. **Pedir a história:** escolhe o tema (ou cola o teu roteiro), o formato (em pé ou deitado), os minutos, o idioma e o visual (novela, cinema, ação, terror, anime, anime de luta, desenho 3D, desenho 2D, quadrinhos ou massinha; o fundo da tela mostra um clipe de cada um). Aperta "Copiar pedido" e cola na tua IA.
 2. **Colar a história:** copia a resposta da IA, aperta "Colar a história" e depois "Pôr na fila".
 3. **Ligar o robô:** na primeira vez, confirma a pasta da extensão e entra na tua conta do HubGuru. Depois ele trabalha escondido.
 
@@ -82,7 +87,7 @@ Usa a versão 1.1 ou mais nova: se o automático falhar, ela mostra como pôr a 
 ## Conferir o arquivo (opcional)
 SHA-256 do instalador:
 ```
-4290bbd7c662964ce70bc02eb52e9931283bca3f8688d01a3de69dc5592640b6
+63dc1152d50f48220c393c61da94b4bd2cac32b69a5745759e2e5c5a51bd89b1
 ```
 
 Feito pelo canal **Ei Curioso**.
