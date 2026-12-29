@@ -87,7 +87,7 @@ Usa a versão 1.1 ou mais nova: se o automático falhar, ela mostra como pôr a 
 ## Conferir o arquivo (opcional)
 SHA-256 do instalador:
 ```
-63dc1152d50f48220c393c61da94b4bd2cac32b69a5745759e2e5c5a51bd89b1
+d201762ebe3462d23375ff5e77acadae4f6d4d87ced4e0906e37dababd0c0914
 ```
 
 Feito pelo canal **Ei Curioso**.
