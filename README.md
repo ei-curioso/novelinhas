@@ -17,6 +17,9 @@
 ## O que dá pra fazer
 - **A IA inventa ou tu já tem o roteiro:** cola a tua história do jeito que estiver, e o programa prepara o pedido pra IA passar ela pro formato certo.
 - **Tua ideia ou sorteio:** se tu não escrever nada, o programa sorteia pessoa, lugar, objeto, segredo e rostos só pra ti, pra história não sair igual à dos outros. O melhor é escrever a tua própria ideia.
+- **Curiosidades com narrador (computador):** escolhe o assunto e uma das 6 vozes, com botão pra escutar antes. O programa mostra os fatos e as fontes pra tu conferir, o robô faz as imagens e a narração, e o vídeo sai com legenda.
+- **Editar uma cena só (computador):** muda o que acontece ou as falas de uma cena, e o robô grava só ela de novo.
+- **Fundo musical próprio (computador):** músicas feitas no Guru pra tua história, com o clima de cada parte.
 - **Recriar um vídeo (computador):** cola o link do YouTube, TikTok ou Facebook, ou escolhe um arquivo. O programa lê plano por plano (câmera, tempo, falas) e prepara o pedido pra tua IA escrever a tua versão, com personagens, falas e lugares teus. Usa vídeo dos outros só como referência de filmagem.
 - **Confere antes de começar:** estilo, tema e resumo aparecem na tela, e tu decide se é isso mesmo.
 - **Receita e passo a passo:** o personagem fala com a câmera e a voz continua por cima das mãos trabalhando.
@@ -90,7 +93,7 @@ Usa a versão 1.1 ou mais nova: se o automático falhar, ela mostra como pôr a 
 ## Conferir o arquivo (opcional)
 SHA-256 do instalador:
 ```
-bde81c5ce8824eb953404e2544d8941e8db4a7d29b4b665fabb1ffe0d9325d7f
+7299794262bf2ae52050a622d4e2cacf2e290fee70ed574525fc230056575b78
 ```
 
 Feito pelo canal **Ei Curioso**.
