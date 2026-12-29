@@ -2,7 +2,7 @@
 <h1 align="center">Ei Curioso Novelinhas</h1>
 <p align="center">Programa gratuito que cria novelinhas com inteligência artificial: tu cola a história e ele faz as fotos, grava as cenas com voz, confere as falas e monta o vídeo com capa e texto do post.</p>
 
-## [⬇️ BAIXAR O PROGRAMA (Windows, 581 MB)](../../releases/latest/download/Instalar-Ei-Curioso-Novelinhas.exe)
+## [⬇️ BAIXAR O PROGRAMA (Windows, 590 MB)](../../releases/latest/download/Instalar-Ei-Curioso-Novelinhas.exe)
 
 ## [📱 BAIXAR NO CELULAR (Android, 3 MB)](../../releases/latest/download/Ei-Curioso-Novelinhas.apk)
 
@@ -17,9 +17,12 @@
 ## O que dá pra fazer
 - **A IA inventa ou tu já tem o roteiro:** cola a tua história do jeito que estiver, e o programa prepara o pedido pra IA passar ela pro formato certo.
 - **Tua ideia ou sorteio:** se tu não escrever nada, o programa sorteia pessoa, lugar, objeto, segredo e rostos só pra ti, pra história não sair igual à dos outros. O melhor é escrever a tua própria ideia.
+- **Recriar um vídeo (computador):** cola o link do YouTube, TikTok ou Facebook, ou escolhe um arquivo. O programa lê plano por plano (câmera, tempo, falas) e prepara o pedido pra tua IA escrever a tua versão, com personagens, falas e lugares teus. Usa vídeo dos outros só como referência de filmagem.
+- **Confere antes de começar:** estilo, tema e resumo aparecem na tela, e tu decide se é isso mesmo.
+- **Receita e passo a passo:** o personagem fala com a câmera e a voz continua por cima das mãos trabalhando.
 - **Estilo cinema:** planos sem fala, detalhes, câmera de vários ângulos e cenas que continuam do último quadro da anterior.
 - **Imagem mais nítida (computador):** liga lá em cima e o vídeo passa no melhorador de imagem do Guru antes de montar. Demora mais.
-- **Dez estilos:** novela, cinema, ação, terror, anime, anime de luta, desenho 3D, desenho 2D, quadrinhos e massinha. Tem até briga coreografada, golpe por golpe.
+- **Onze estilos:** novela, cinema, ação, terror, anime, anime de luta, frutinhas, desenho 3D, desenho 2D, quadrinhos e massinha. Tem até briga coreografada, golpe por golpe.
 - **Em pé ou deitado:** 9:16 pro TikTok, Reels e Shorts, ou 16:9 pro YouTube.
 - **Tamanho em minutos:** de 1 a 25. Ele calcula as partes e as cenas.
 - **Continuar a história:** pediram parte 2? Um botão puxa a mesma história, com os mesmos personagens, rostos e lugares.
@@ -87,7 +90,7 @@ Usa a versão 1.1 ou mais nova: se o automático falhar, ela mostra como pôr a 
 ## Conferir o arquivo (opcional)
 SHA-256 do instalador:
 ```
-d201762ebe3462d23375ff5e77acadae4f6d4d87ced4e0906e37dababd0c0914
+bde81c5ce8824eb953404e2544d8941e8db4a7d29b4b665fabb1ffe0d9325d7f
 ```
 
 Feito pelo canal **Ei Curioso**.
