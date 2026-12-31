@@ -15,6 +15,7 @@
 - Uns 2 GB livres pro programa e mais uns 2 GB pra cada história.
 
 ## O que dá pra fazer
+- **Conectar minha IA (computador):** liga o Claude, o ChatGPT ou o Muse uma vez. Depois tu só diz o tema: a IA escreve e a história entra na fila.
 - **A IA inventa ou tu já tem o roteiro:** cola a tua história do jeito que estiver, e o programa prepara o pedido pra IA passar ela pro formato certo.
 - **Tua ideia ou sorteio:** se tu não escrever nada, o programa sorteia pessoa, lugar, objeto, segredo e rostos só pra ti, pra história não sair igual à dos outros. O melhor é escrever a tua própria ideia.
 - **Curiosidades com narrador (computador):** escolhe o assunto e uma das 6 vozes, com botão pra escutar antes. O programa mostra os fatos e as fontes pra tu conferir, o robô faz as imagens e a narração, e o vídeo sai com legenda.
@@ -54,10 +55,16 @@ Quem fala é a inteligência artificial do gerador: nos idiomas mais comuns a pr
 
 **Deu "Erro 5: Acesso negado"?** É o Windows ou o antivírus que não deixou o instalador abrir. Baixa de novo por este site, clica no arquivo com o botão direito > **Propriedades** > marca **Desbloquear** (se aparecer) > OK. Reinicia, clica com o botão direito e escolhe **Executar como administrador**. Se continuar, abre **Segurança do Windows** > **Proteção contra vírus e ameaças** > **Histórico de proteção**, acha o instalador e escolhe **Permitir**. Só libera esse arquivo, sem desligar o antivírus.
 
+## Na primeira vez: "Comece por aqui"
+O programa abre numa tela só, com 3 passos, e confere cada um sozinho:
+1. **Pôr a extensão do robô:** aperta em **Comece por aqui** e, na janelinha, em **Selecionar pasta**. A pasta já vem preenchida.
+2. **Entrar na conta do HubGuru:** entra na janela que abriu e aperta em **Já entrei**.
+3. **Conectar a tua IA:** Claude, ChatGPT ou Muse. Dá pra fazer depois.
+
 ## Como usar
 1. **Pedir a história:** escolhe o tema (ou cola o teu roteiro), o formato (em pé ou deitado), os minutos, o idioma e o visual (novela, cinema, ação, terror, anime, anime de luta, desenho 3D, desenho 2D, quadrinhos ou massinha; o fundo da tela mostra um clipe de cada um). Aperta "Copiar pedido" e cola na tua IA.
 2. **Colar a história:** copia a resposta da IA, aperta "Colar a história" e depois "Pôr na fila".
-3. **Ligar o robô:** na primeira vez, confirma a pasta da extensão e entra na tua conta do HubGuru. Depois ele trabalha escondido.
+3. **Ligar o robô:** ele trabalha escondido.
 
 O vídeo, a capa e o texto ficam na pasta **Novelinhas prontas**, na Área de Trabalho.
 
@@ -77,7 +84,7 @@ O vídeo pronto aparece na galeria do celular. Se o celular desligar no meio, ab
 O celular ainda não confere as falas, não corta silêncio e não faz a capa: isso é só no programa do computador.
 
 ## Deu "Faltou a extensão"?
-1. Fecha as janelas do Chrome que o programa abriu e aperta **Ligar** de novo.
+1. Fecha as janelas do Chrome que o programa abriu e aperta **Tentar de novo** (ou **Ligar**).
 2. Espera a janelinha abrir com a pasta já preenchida e aperta **Selecionar pasta** (não aperta Cancelar nem o X).
 3. Se o campo estiver vazio, cola isto nele: `%USERPROFILE%\Ei Curioso Novelinhas\_programa\extensao`
 
@@ -93,7 +100,7 @@ Usa a versão 1.1 ou mais nova: se o automático falhar, ela mostra como pôr a 
 ## Conferir o arquivo (opcional)
 SHA-256 do instalador:
 ```
-e6f418a15349855963e941e79ee2a853ee761b42391b3b4c54b63f50963a8825
+2f5f51708ebcecbb30902fdf71f6099435ea178168a8c3052ac63ae269a16e8d
 ```
 
 Feito pelo canal **Ei Curioso**.
