@@ -27,7 +27,7 @@
 - **Imagem mais nítida (computador):** liga lá em cima e o vídeo passa no melhorador de imagem do Guru antes de montar. Demora mais.
 - **Onze estilos:** novela, cinema, ação, terror, anime, anime de luta, frutinhas, desenho 3D, desenho 2D, quadrinhos e massinha. Tem até briga coreografada, golpe por golpe.
 - **Em pé ou deitado:** 9:16 pro TikTok, Reels e Shorts, ou 16:9 pro YouTube.
-- **Tamanho em minutos:** de 1 a 25. Ele calcula as partes e as cenas.
+- **Tamanho em minutos:** de 1 a 25, de meio em meio minuto. Ele calcula as partes e as cenas.
 - **Continuar a história:** pediram parte 2? Um botão puxa a mesma história, com os mesmos personagens, rostos e lugares.
 - **Juntar tudo num vídeo só:** quando as partes ficam prontas, ele junta sozinho e avisa.
 - **Fila com prioridade:** arrasta uma história pra cima ou pausa. O robô termina a cena, guarda e troca.
@@ -93,7 +93,7 @@ Usa a versão 1.1 ou mais nova: se o automático falhar, ela mostra como pôr a 
 ## Conferir o arquivo (opcional)
 SHA-256 do instalador:
 ```
-258402bb0717c9a61556af97549175c2f45066db588edd7f72dd7dac822610ec
+e6f418a15349855963e941e79ee2a853ee761b42391b3b4c54b63f50963a8825
 ```
 
 Feito pelo canal **Ei Curioso**.
